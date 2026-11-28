@@ -1,0 +1,9 @@
+{
+  "versionCode": 10100,
+  "versionName": "1.1",
+  "changelog": "Update check, 28-day codes that start counting at first activation, and a days-left label.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.1/Thoth-Code-Setup-1.1.exe",
+  "sha256": "0cb433e6da64454d029bad58dd5df602f79cfc82e3f034e2299fdac2e9345dd9",
+  "size": 78218529,
+  "page": "https://momo1144-mo.github.io/thoth-download/"
+}

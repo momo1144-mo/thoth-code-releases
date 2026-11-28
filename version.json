@@ -1,9 +1,9 @@
 {
-  "versionCode": 10200,
-  "versionName": "1.2",
-  "changelog": "Clean code cards instead of raw JSON, file panel with nested folders, Settings with themes and days left, clear chat and delete task, New task works while running.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.2/Thoth-Code-Setup-1.2.exe",
-  "sha256": "eb32f0082dfd67726c527f9c431e2f6a40d9e42092701089896494c0f882c922",
-  "size": 78219592,
+  "versionCode": 10201,
+  "versionName": "1.2.1",
+  "changelog": "File-first writing with an approval card, one language per reply, repeated plans removed, new file and folder icons.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.2.1/Thoth-Code-Setup-1.2.1.exe",
+  "sha256": "82550940faed1f100e1e33c38613a75b0ae63b08a2203e428dfe83042fccacce",
+  "size": 78213413,
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }

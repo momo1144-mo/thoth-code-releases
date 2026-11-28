@@ -1,9 +1,9 @@
 {
-  "versionCode": 10100,
-  "versionName": "1.1",
-  "changelog": "Update check, 28-day codes that start counting at first activation, and a days-left label.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.1/Thoth-Code-Setup-1.1.exe",
-  "sha256": "0cb433e6da64454d029bad58dd5df602f79cfc82e3f034e2299fdac2e9345dd9",
-  "size": 78218529,
+  "versionCode": 10200,
+  "versionName": "1.2",
+  "changelog": "Clean code cards instead of raw JSON, file panel with nested folders, Settings with themes and days left, clear chat and delete task, New task works while running.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.2/Thoth-Code-Setup-1.2.exe",
+  "sha256": "eb32f0082dfd67726c527f9c431e2f6a40d9e42092701089896494c0f882c922",
+  "size": 78219592,
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }

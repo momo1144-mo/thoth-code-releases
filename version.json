@@ -1,9 +1,9 @@
 {
-  "versionCode": 10301,
-  "versionName": "1.3.1",
-  "changelog": "Clearer Autonomous mode wording: it is a safety check, not a sandbox. Same features as 1.3.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.3.1/Thoth-Code-Setup-1.3.1.exe",
-  "sha256": "7128d2f1aa7bf4c6c482fa1adb4b90e5e9414e9559c886c14c3c394b02dd6fa7",
-  "size": 78281910,
+  "versionCode": 10302,
+  "versionName": "1.3.2",
+  "changelog": "Top menu bar (File, Edit, View, Agent, Terminal, Help), full light theme, Stop Thoth.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.3.2/Thoth-Code-Setup-1.3.2.exe",
+  "sha256": "66518349e3a4a0d53217c7e90ca04ed5737fdcd8c0f143874f3ec48a31eaceab",
+  "size": 78273438,
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }

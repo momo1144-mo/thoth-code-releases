@@ -1,9 +1,9 @@
 {
-  "versionCode": 10600,
-  "versionName": "1.6",
-  "changelog": "Terminal tab (open/close), cleaner dark terminal, UTF-8 output, no step limit, smoother waits, desktop notifications.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.6/Thoth-Code-Setup-1.6.exe",
-  "sha256": "fc7792ac1f0991bac038d14c1669c8ef00ceb38d988a2f5d30837646cfc98a45",
-  "size": 78287838,
+  "versionCode": 10601,
+  "versionName": "1.6.1",
+  "changelog": "Clickable option cards (the agent keeps working while you choose), auto-growing input, in-app approval card, steadier reply language.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.6.1/Thoth-Code-Setup-1.6.1.exe",
+  "sha256": "443701104446a377031317ddfe7952cec957c52aff35c25a56118cb363a39637",
+  "size": 78277465,
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }

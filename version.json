@@ -1,9 +1,9 @@
 {
-  "versionCode": 10300,
-  "versionName": "1.3",
-  "changelog": "New invite codes with email sign-in. Old codes stop working in this version, so update from the banner.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.3/Thoth-Code-Setup-1.3.exe",
-  "sha256": "b77cef030593c015baca5e968524d09c997f977d265e7fb08510e4f9a70587c2",
-  "size": 78281331,
+  "versionCode": 10301,
+  "versionName": "1.3.1",
+  "changelog": "Clearer Autonomous mode wording: it is a safety check, not a sandbox. Same features as 1.3.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.3.1/Thoth-Code-Setup-1.3.1.exe",
+  "sha256": "7128d2f1aa7bf4c6c482fa1adb4b90e5e9414e9559c886c14c3c394b02dd6fa7",
+  "size": 78281910,
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }

@@ -1,9 +1,17 @@
 {
-  "versionCode": 10700,
-  "versionName": "1.7",
-  "changelog": "PowerShell support, one-time permissions screen (with an optional Full access switch), double review, any-language guidance, identity answers, and activation records in Firebase.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.7/Thoth-Code-Setup-1.7.exe",
-  "sha256": "fa61474e4b26e77b3f1110047a49b42775e5561adc242d4a546a29f0da6c0308",
-  "size": 78285342,
+  "versionCode": 10800,
+  "versionName": "1.8",
+  "changelog": "Thoth Code now answers normal questions in conversation, plus better working habits (reads files first, finds the root cause, checks its own work) and lighter context. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.8/Thoth-Code-Setup-1.8.exe",
+  "sha256": "6a8d38a56b3e478d5f1050c4550736381f09f26278d9fbd320194673d74fd8c9",
+  "size": 78274579,
+  "ia32": {
+    "versionCode": 10800,
+    "versionName": "1.8",
+    "changelog": "Thoth Code now answers normal questions in conversation, plus better working habits and lighter context.",
+    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.8/Thoth-Code-Win10-32bit-Setup-1.8.exe",
+    "sha256": "b1cf99563acfee16ffa8b3d9cb41bb32dab45432863bd003f28cd317c200038f",
+    "size": 73383333
+  },
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }

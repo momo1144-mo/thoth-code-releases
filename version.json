@@ -1,9 +1,9 @@
 {
-  "versionCode": 10602,
-  "versionName": "1.6.2",
-  "changelog": "Steadier agent: fixes errors with small edits instead of rewriting files, no duplicate copies of files, and no false stop in long builds.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.6.2/Thoth-Code-Setup-1.6.2.exe",
-  "sha256": "25b1752b762f6ea314c02459875b2797a25f4dfc87fed86eaa7c13ceb1db1afc",
-  "size": 78281994,
+  "versionCode": 10700,
+  "versionName": "1.7",
+  "changelog": "PowerShell support, one-time permissions screen (with an optional Full access switch), double review, any-language guidance, identity answers, and activation records in Firebase.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.7/Thoth-Code-Setup-1.7.exe",
+  "sha256": "fa61474e4b26e77b3f1110047a49b42775e5561adc242d4a546a29f0da6c0308",
+  "size": 78285342,
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }

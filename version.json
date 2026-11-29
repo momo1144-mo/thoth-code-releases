@@ -1,9 +1,9 @@
 {
-  "versionCode": 10601,
-  "versionName": "1.6.1",
-  "changelog": "Clickable option cards (the agent keeps working while you choose), auto-growing input, in-app approval card, steadier reply language.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.6.1/Thoth-Code-Setup-1.6.1.exe",
-  "sha256": "443701104446a377031317ddfe7952cec957c52aff35c25a56118cb363a39637",
-  "size": 78277465,
+  "versionCode": 10602,
+  "versionName": "1.6.2",
+  "changelog": "Steadier agent: fixes errors with small edits instead of rewriting files, no duplicate copies of files, and no false stop in long builds.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.6.2/Thoth-Code-Setup-1.6.2.exe",
+  "sha256": "25b1752b762f6ea314c02459875b2797a25f4dfc87fed86eaa7c13ceb1db1afc",
+  "size": 78281994,
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }

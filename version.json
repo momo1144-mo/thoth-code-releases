@@ -1,9 +1,9 @@
 {
-  "versionCode": 10201,
-  "versionName": "1.2.1",
-  "changelog": "File-first writing with an approval card, one language per reply, repeated plans removed, new file and folder icons.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.2.1/Thoth-Code-Setup-1.2.1.exe",
-  "sha256": "82550940faed1f100e1e33c38613a75b0ae63b08a2203e428dfe83042fccacce",
-  "size": 78213413,
+  "versionCode": 10202,
+  "versionName": "1.2.2",
+  "changelog": "Fewer errors, no duplicate files, terminal panel, plan-first for new builds, Arabic RTL and glass design rules, real Settings page with account info, email sign-in.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.2.2/Thoth-Code-Setup-1.2.2.exe",
+  "sha256": "1f558852e8167fa86688c8a83c6b43098211b73356b2db5ddb2c1a71d659306d",
+  "size": 78267410,
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }

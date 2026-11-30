@@ -1,22 +1,22 @@
 {
-  "versionCode": 20100,
-  "versionName": "2.1",
-  "changelog": "Thoth Code 2.1.0: sign in with your Thoth account email and password, weekly request allowance (Pro 50, Max 200), Code and Planning modes, stronger results for paid plans. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.1.0/Thoth-Code-Setup-2.1.0.exe",
-  "sha256": "6cb651ee52caeee7d022340ad28a517164a0a061a539995a08ecbc8d5f07c69e",
-  "size": 78293299,
+  "versionCode": 20101,
+  "versionName": "2.1.1",
+  "changelog": "Thoth Code 2.1.1: 10 more free coding and chat models added to the automatic rotation, all verified working. Everything else is unchanged from 2.1: same sign-in, weekly allowance, Code and Planning modes. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.1.1/Thoth-Code-Setup-2.1.1.exe",
+  "sha256": "e64e5cc73a21c7e6dd3854b9050c4825b39888b6bdf858d0e8c32434ec6eb592",
+  "size": 78286166,
   "ia32": {
-    "versionCode": 20100,
-    "versionName": "2.1",
-    "changelog": "Thoth Code 2.1.0: sign in with your Thoth account email and password, weekly request allowance (Pro 50, Max 200), Code and Planning modes, stronger results for paid plans. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
-    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.1.0/Thoth-Code-Win10-32bit-Setup-2.1.0.exe",
-    "sha256": "2bffa22fb884f40ed36f80695e5fb7835acc33aeacafce9f6be814e82d51c335",
-    "size": 73396259
+    "versionCode": 20101,
+    "versionName": "2.1.1",
+    "changelog": "Thoth Code 2.1.1: 10 more free coding and chat models added to the automatic rotation, all verified working. Everything else is unchanged from 2.1: same sign-in, weekly allowance, Code and Planning modes. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
+    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.1.1/Thoth-Code-Win10-32bit-Setup-2.1.1.exe",
+    "sha256": "592572b467020477db62c7d2ea14361702ad201962bb20069fa9d495d69f330d",
+    "size": 73392361
   },
   "win7": {
-    "versionCode": 20100,
-    "versionName": "2.1",
-    "changelog": "Thoth Code 2.1.0: sign in with your Thoth account email and password, weekly request allowance (Pro 50, Max 200), Code and Planning modes, stronger results for paid plans. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
+    "versionCode": 20101,
+    "versionName": "2.1.1",
+    "changelog": "Thoth Code 2.1.1: 10 more free coding and chat models added to the automatic rotation, all verified working. Everything else is unchanged from 2.1: same sign-in, weekly allowance, Code and Planning modes. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
     "page": "https://momo1144-mo.github.io/thoth-download/"
   },
   "page": "https://momo1144-mo.github.io/thoth-download/"

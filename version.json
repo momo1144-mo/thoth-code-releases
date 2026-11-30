@@ -1,17 +1,23 @@
 {
-  "versionCode": 10800,
-  "versionName": "1.8",
-  "changelog": "Thoth Code now answers normal questions in conversation, plus better working habits (reads files first, finds the root cause, checks its own work) and lighter context. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.8/Thoth-Code-Setup-1.8.exe",
-  "sha256": "6a8d38a56b3e478d5f1050c4550736381f09f26278d9fbd320194673d74fd8c9",
-  "size": 78274579,
+  "versionCode": 10803,
+  "versionName": "1.8.3",
+  "changelog": "Thoth Code 1.8.3: quicker one-click terminal and tabs, blue input border, and the name Thoth Code everywhere. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.8.3/Thoth-Code-Setup-1.8.3.exe",
+  "sha256": "0586905a5b260dfc9ff8321d699a66022105521eb0307e99879992ae7bf82ce0",
+  "size": 78277949,
   "ia32": {
-    "versionCode": 10800,
-    "versionName": "1.8",
-    "changelog": "Thoth Code now answers normal questions in conversation, plus better working habits and lighter context.",
-    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.8/Thoth-Code-Win10-32bit-Setup-1.8.exe",
-    "sha256": "b1cf99563acfee16ffa8b3d9cb41bb32dab45432863bd003f28cd317c200038f",
-    "size": 73383333
+    "versionCode": 10803,
+    "versionName": "1.8.3",
+    "changelog": "Thoth Code 1.8.3: quicker one-click terminal and tabs, blue input border, and the name Thoth Code everywhere. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
+    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.8.3/Thoth-Code-Win10-32bit-Setup-1.8.3.exe",
+    "sha256": "61b0f60e651792860cc862e9a2c9cc88b4d637afa081d20db60aab287e1d8b0c",
+    "size": 73389856
+  },
+  "win7": {
+    "versionCode": 10803,
+    "versionName": "1.8.3",
+    "changelog": "Thoth Code 1.8.3: quicker one-click terminal and tabs, blue input border, and the name Thoth Code everywhere. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
+    "page": "https://momo1144-mo.github.io/thoth-download/"
   },
   "page": "https://momo1144-mo.github.io/thoth-download/"
 }

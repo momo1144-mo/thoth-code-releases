@@ -1,22 +1,22 @@
 {
-  "versionCode": 10803,
-  "versionName": "1.8.3",
-  "changelog": "Thoth Code 1.8.3: quicker one-click terminal and tabs, blue input border, and the name Thoth Code everywhere. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.8.3/Thoth-Code-Setup-1.8.3.exe",
-  "sha256": "0586905a5b260dfc9ff8321d699a66022105521eb0307e99879992ae7bf82ce0",
-  "size": 78277949,
+  "versionCode": 10900,
+  "versionName": "1.9.0",
+  "changelog": "Thoth Code 1.9.0: subscription plans (Basic, Pro, Max) with a per-day request limit, plan and requests left shown in Settings, and an Upgrade plan button. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.9.0/Thoth-Code-Setup-1.9.0.exe",
+  "sha256": "5f01b8c0ca38da8514cdfd7d436368bab78089195f696497818799db1e67a8d7",
+  "size": 78274626,
   "ia32": {
-    "versionCode": 10803,
-    "versionName": "1.8.3",
-    "changelog": "Thoth Code 1.8.3: quicker one-click terminal and tabs, blue input border, and the name Thoth Code everywhere. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
-    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.8.3/Thoth-Code-Win10-32bit-Setup-1.8.3.exe",
-    "sha256": "61b0f60e651792860cc862e9a2c9cc88b4d637afa081d20db60aab287e1d8b0c",
-    "size": 73389856
+    "versionCode": 10900,
+    "versionName": "1.9.0",
+    "changelog": "Thoth Code 1.9.0: subscription plans (Basic, Pro, Max) with a per-day request limit, plan and requests left shown in Settings, and an Upgrade plan button. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
+    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.9.0/Thoth-Code-Win10-32bit-Setup-1.9.0.exe",
+    "sha256": "79ad5d0d10feabc137da6afc04ffd75fe509a6a89501e048424750c459c1bcaa",
+    "size": 73385892
   },
   "win7": {
-    "versionCode": 10803,
-    "versionName": "1.8.3",
-    "changelog": "Thoth Code 1.8.3: quicker one-click terminal and tabs, blue input border, and the name Thoth Code everywhere. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
+    "versionCode": 10900,
+    "versionName": "1.9.0",
+    "changelog": "Thoth Code 1.9.0: subscription plans (Basic, Pro, Max) with a per-day request limit, plan and requests left shown in Settings, and an Upgrade plan button. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
     "page": "https://momo1144-mo.github.io/thoth-download/"
   },
   "page": "https://momo1144-mo.github.io/thoth-download/"

@@ -1,22 +1,22 @@
 {
-  "versionCode": 10900,
-  "versionName": "1.9.0",
-  "changelog": "Thoth Code 1.9.0: subscription plans (Basic, Pro, Max) with a per-day request limit, plan and requests left shown in Settings, and an Upgrade plan button. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.9.0/Thoth-Code-Setup-1.9.0.exe",
-  "sha256": "5f01b8c0ca38da8514cdfd7d436368bab78089195f696497818799db1e67a8d7",
-  "size": 78274626,
+  "versionCode": 20100,
+  "versionName": "2.1",
+  "changelog": "Thoth Code 2.1.0: sign in with your Thoth account email and password, weekly request allowance (Pro 50, Max 200), Code and Planning modes, stronger results for paid plans. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.1.0/Thoth-Code-Setup-2.1.0.exe",
+  "sha256": "6cb651ee52caeee7d022340ad28a517164a0a061a539995a08ecbc8d5f07c69e",
+  "size": 78293299,
   "ia32": {
-    "versionCode": 10900,
-    "versionName": "1.9.0",
-    "changelog": "Thoth Code 1.9.0: subscription plans (Basic, Pro, Max) with a per-day request limit, plan and requests left shown in Settings, and an Upgrade plan button. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
-    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v1.9.0/Thoth-Code-Win10-32bit-Setup-1.9.0.exe",
-    "sha256": "79ad5d0d10feabc137da6afc04ffd75fe509a6a89501e048424750c459c1bcaa",
-    "size": 73385892
+    "versionCode": 20100,
+    "versionName": "2.1",
+    "changelog": "Thoth Code 2.1.0: sign in with your Thoth account email and password, weekly request allowance (Pro 50, Max 200), Code and Planning modes, stronger results for paid plans. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
+    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.1.0/Thoth-Code-Win10-32bit-Setup-2.1.0.exe",
+    "sha256": "2bffa22fb884f40ed36f80695e5fb7835acc33aeacafce9f6be814e82d51c335",
+    "size": 73396259
   },
   "win7": {
-    "versionCode": 10900,
-    "versionName": "1.9.0",
-    "changelog": "Thoth Code 1.9.0: subscription plans (Basic, Pro, Max) with a per-day request limit, plan and requests left shown in Settings, and an Upgrade plan button. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
+    "versionCode": 20100,
+    "versionName": "2.1",
+    "changelog": "Thoth Code 2.1.0: sign in with your Thoth account email and password, weekly request allowance (Pro 50, Max 200), Code and Planning modes, stronger results for paid plans. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
     "page": "https://momo1144-mo.github.io/thoth-download/"
   },
   "page": "https://momo1144-mo.github.io/thoth-download/"

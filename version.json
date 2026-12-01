@@ -1,22 +1,22 @@
 {
-  "versionCode": 20101,
-  "versionName": "2.1.1",
-  "changelog": "Thoth Code 2.1.1: 10 more free coding and chat models added to the automatic rotation, all verified working. Everything else is unchanged from 2.1: same sign-in, weekly allowance, Code and Planning modes. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.1.1/Thoth-Code-Setup-2.1.1.exe",
-  "sha256": "e64e5cc73a21c7e6dd3854b9050c4825b39888b6bdf858d0e8c32434ec6eb592",
-  "size": 78286166,
+  "versionCode": 20200,
+  "versionName": "2.2.0",
+  "changelog": "Thoth Code 2.2: fixes the generation loop skip and adds a live plan-update listener. Installers rebuilt and each verified with a full extraction integrity check before publishing.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.2.0/Thoth-Code-Setup-2.2.0.exe",
+  "sha256": "09b6900c325aa08fed2c990abfbd3a4c9132c95a4c8ddab7e4657cd13a6af492",
+  "size": 78292758,
   "ia32": {
-    "versionCode": 20101,
-    "versionName": "2.1.1",
-    "changelog": "Thoth Code 2.1.1: 10 more free coding and chat models added to the automatic rotation, all verified working. Everything else is unchanged from 2.1: same sign-in, weekly allowance, Code and Planning modes. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
-    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.1.1/Thoth-Code-Win10-32bit-Setup-2.1.1.exe",
-    "sha256": "592572b467020477db62c7d2ea14361702ad201962bb20069fa9d495d69f330d",
-    "size": 73392361
+    "versionCode": 20200,
+    "versionName": "2.2.0",
+    "changelog": "Thoth Code 2.2: fixes the generation loop skip and adds a live plan-update listener. Installers rebuilt and each verified with a full extraction integrity check before publishing.",
+    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.2.0/Thoth-Code-Win10-32bit-Setup-2.2.0.exe",
+    "sha256": "b461aa42f40a211cbe230e687491c048d106e2465e3b6b7b91d3b4460609dee3",
+    "size": 73391621
   },
   "win7": {
-    "versionCode": 20101,
-    "versionName": "2.1.1",
-    "changelog": "Thoth Code 2.1.1: 10 more free coding and chat models added to the automatic rotation, all verified working. Everything else is unchanged from 2.1: same sign-in, weekly allowance, Code and Planning modes. Four installers: Windows 10/11 and Windows 7, 32 and 64-bit.",
+    "versionCode": 20200,
+    "versionName": "2.2.0",
+    "changelog": "Thoth Code 2.2: fixes the generation loop skip and adds a live plan-update listener. Installers rebuilt and each verified with a full extraction integrity check before publishing.",
     "page": "https://momo1144-mo.github.io/thoth-download/"
   },
   "page": "https://momo1144-mo.github.io/thoth-download/"

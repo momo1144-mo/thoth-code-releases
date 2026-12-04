@@ -1,22 +1,22 @@
 {
-  "versionCode": 20300,
-  "versionName": "2.3.0",
-  "changelog": "Thoth Code 2.3: Thoth Basic users can now use Thoth Code, with 10 requests per week. Pro and Max are unchanged.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.3.0/Thoth-Code-Setup-2.3.0.exe",
-  "sha256": "f7f7ee4818925ad5c3943d769402cbf02629a7a9f5cf80cafa7a09d8f265be9a",
-  "size": 78252371,
+  "versionCode": 20400,
+  "versionName": "2.4.0",
+  "changelog": "Thoth Code 2.4: sign-in and chat now work on Windows 7. Thoth Basic keeps its 10 requests per week.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.4/Thoth-Code-Setup-2.4.0.exe",
+  "sha256": "01ce99775247f43fffd07dd6f2e93d2472a5a0b22a36d600370061cadbf96dcb",
+  "size": 78321066,
   "ia32": {
-    "versionCode": 20300,
-    "versionName": "2.3.0",
-    "changelog": "Thoth Code 2.3: Thoth Basic users can now use Thoth Code, with 10 requests per week. Pro and Max are unchanged.",
-    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.3.0/Thoth-Code-Win10-32bit-Setup-2.3.0.exe",
-    "sha256": "7816670b55c6a77546ae03108737fd185dbd90366dea188480b822339babd8d0",
-    "size": 73342068
+    "versionCode": 20400,
+    "versionName": "2.4.0",
+    "changelog": "Thoth Code 2.4: sign-in and chat now work on Windows 7. Thoth Basic keeps its 10 requests per week.",
+    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.4/Thoth-Code-Win10-32bit-Setup-2.4.0.exe",
+    "sha256": "b9eb63c76f2d2093728bfdadbdca3dd14cb178f656ce4f167b034b20950cfec3",
+    "size": 73407498
   },
   "win7": {
-    "versionCode": 20300,
-    "versionName": "2.3.0",
-    "changelog": "Thoth Code 2.3: Thoth Basic users can now use Thoth Code, with 10 requests per week. Pro and Max are unchanged.",
+    "versionCode": 20400,
+    "versionName": "2.4.0",
+    "changelog": "Thoth Code 2.4: sign-in and chat now work on Windows 7. Thoth Basic keeps its 10 requests per week.",
     "page": "https://momo1144-mo.github.io/thoth-download/"
   },
   "page": "https://momo1144-mo.github.io/thoth-download/"

@@ -1,22 +1,22 @@
 {
-  "versionCode": 20400,
-  "versionName": "2.4.0",
-  "changelog": "Thoth Code 2.4: sign-in and chat now work on Windows 7. Thoth Basic keeps its 10 requests per week.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.4/Thoth-Code-Setup-2.4.0.exe",
-  "sha256": "01ce99775247f43fffd07dd6f2e93d2472a5a0b22a36d600370061cadbf96dcb",
-  "size": 78321066,
+  "versionCode": 20401,
+  "versionName": "2.4.1",
+  "changelog": "Thoth Code 2.4.1: it now finishes the work in hand before fixing earlier mistakes, and no longer rebuilds the same files again and again. Thoth Basic keeps its 10 requests per week.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.4.1/Thoth-Code-Setup-2.4.1.exe",
+  "sha256": "47d923969d5975fb9edd61391896a9f6cd780fbe24df179050a7f30f59402621",
+  "size": 78229321,
   "ia32": {
-    "versionCode": 20400,
-    "versionName": "2.4.0",
-    "changelog": "Thoth Code 2.4: sign-in and chat now work on Windows 7. Thoth Basic keeps its 10 requests per week.",
-    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.4/Thoth-Code-Win10-32bit-Setup-2.4.0.exe",
-    "sha256": "b9eb63c76f2d2093728bfdadbdca3dd14cb178f656ce4f167b034b20950cfec3",
-    "size": 73407498
+    "versionCode": 20401,
+    "versionName": "2.4.1",
+    "changelog": "Thoth Code 2.4.1: it now finishes the work in hand before fixing earlier mistakes, and no longer rebuilds the same files again and again. Thoth Basic keeps its 10 requests per week.",
+    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.4.1/Thoth-Code-Win10-32bit-Setup-2.4.1.exe",
+    "sha256": "f069009ca90aa60fc29209e3184ad875bb4705a293fc24858aa4286464bb7afb",
+    "size": 73336685
   },
   "win7": {
-    "versionCode": 20400,
-    "versionName": "2.4.0",
-    "changelog": "Thoth Code 2.4: sign-in and chat now work on Windows 7. Thoth Basic keeps its 10 requests per week.",
+    "versionCode": 20401,
+    "versionName": "2.4.1",
+    "changelog": "Thoth Code 2.4.1: it now finishes the work in hand before fixing earlier mistakes, and no longer rebuilds the same files again and again. Thoth Basic keeps its 10 requests per week.",
     "page": "https://momo1144-mo.github.io/thoth-download/"
   },
   "page": "https://momo1144-mo.github.io/thoth-download/"

@@ -1,22 +1,22 @@
 {
-  "versionCode": 20200,
-  "versionName": "2.2.0",
-  "changelog": "Thoth Code 2.2: fixes the generation loop skip and adds a live plan-update listener. Installers rebuilt and each verified with a full extraction integrity check before publishing.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.2.0/Thoth-Code-Setup-2.2.0.exe",
-  "sha256": "09b6900c325aa08fed2c990abfbd3a4c9132c95a4c8ddab7e4657cd13a6af492",
-  "size": 78292758,
+  "versionCode": 20300,
+  "versionName": "2.3.0",
+  "changelog": "Thoth Code 2.3: Thoth Basic users can now use Thoth Code, with 10 requests per week. Pro and Max are unchanged.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.3.0/Thoth-Code-Setup-2.3.0.exe",
+  "sha256": "f7f7ee4818925ad5c3943d769402cbf02629a7a9f5cf80cafa7a09d8f265be9a",
+  "size": 78252371,
   "ia32": {
-    "versionCode": 20200,
-    "versionName": "2.2.0",
-    "changelog": "Thoth Code 2.2: fixes the generation loop skip and adds a live plan-update listener. Installers rebuilt and each verified with a full extraction integrity check before publishing.",
-    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.2.0/Thoth-Code-Win10-32bit-Setup-2.2.0.exe",
-    "sha256": "b461aa42f40a211cbe230e687491c048d106e2465e3b6b7b91d3b4460609dee3",
-    "size": 73391621
+    "versionCode": 20300,
+    "versionName": "2.3.0",
+    "changelog": "Thoth Code 2.3: Thoth Basic users can now use Thoth Code, with 10 requests per week. Pro and Max are unchanged.",
+    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.3.0/Thoth-Code-Win10-32bit-Setup-2.3.0.exe",
+    "sha256": "7816670b55c6a77546ae03108737fd185dbd90366dea188480b822339babd8d0",
+    "size": 73342068
   },
   "win7": {
-    "versionCode": 20200,
-    "versionName": "2.2.0",
-    "changelog": "Thoth Code 2.2: fixes the generation loop skip and adds a live plan-update listener. Installers rebuilt and each verified with a full extraction integrity check before publishing.",
+    "versionCode": 20300,
+    "versionName": "2.3.0",
+    "changelog": "Thoth Code 2.3: Thoth Basic users can now use Thoth Code, with 10 requests per week. Pro and Max are unchanged.",
     "page": "https://momo1144-mo.github.io/thoth-download/"
   },
   "page": "https://momo1144-mo.github.io/thoth-download/"

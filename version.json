@@ -1,22 +1,22 @@
 {
-  "versionCode": 20401,
-  "versionName": "2.4.1",
-  "changelog": "Thoth Code 2.4.1: it now finishes the work in hand before fixing earlier mistakes, and no longer rebuilds the same files again and again. Thoth Basic keeps its 10 requests per week.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.4.1/Thoth-Code-Setup-2.4.1.exe",
-  "sha256": "47d923969d5975fb9edd61391896a9f6cd780fbe24df179050a7f30f59402621",
-  "size": 78229321,
+  "versionCode": 20500,
+  "versionName": "2.5.0",
+  "changelog": "Thoth Code 2.5.0: weekly limits are now in tokens (Basic 2M, Pro 10M, Max 40M, Ultra unlimited) with a battery display synced to your account, and the agent is smarter: it finishes the work in hand, fixes earlier mistakes afterwards, and no longer stops after a small fix.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.5.0/Thoth-Code-Setup-2.5.0.exe",
+  "sha256": "59722ed6cb25e9ef18198e72527140d1fd41ca24b2021d7a9a0ece344608fa72",
+  "size": 78250120,
   "ia32": {
-    "versionCode": 20401,
-    "versionName": "2.4.1",
-    "changelog": "Thoth Code 2.4.1: it now finishes the work in hand before fixing earlier mistakes, and no longer rebuilds the same files again and again. Thoth Basic keeps its 10 requests per week.",
-    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.4.1/Thoth-Code-Win10-32bit-Setup-2.4.1.exe",
-    "sha256": "f069009ca90aa60fc29209e3184ad875bb4705a293fc24858aa4286464bb7afb",
-    "size": 73336685
+    "versionCode": 20500,
+    "versionName": "2.5.0",
+    "changelog": "Thoth Code 2.5.0: weekly limits are now in tokens (Basic 2M, Pro 10M, Max 40M, Ultra unlimited) with a battery display synced to your account, and the agent is smarter: it finishes the work in hand, fixes earlier mistakes afterwards, and no longer stops after a small fix.",
+    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.5.0/Thoth-Code-Win10-32bit-Setup-2.5.0.exe",
+    "sha256": "a46fc3996b89694f3a83fcd65dc3afabd933a5b06a02c799545ca80f5880e18f",
+    "size": 73345056
   },
   "win7": {
-    "versionCode": 20401,
-    "versionName": "2.4.1",
-    "changelog": "Thoth Code 2.4.1: it now finishes the work in hand before fixing earlier mistakes, and no longer rebuilds the same files again and again. Thoth Basic keeps its 10 requests per week.",
+    "versionCode": 20500,
+    "versionName": "2.5.0",
+    "changelog": "Thoth Code 2.5.0: weekly limits are now in tokens (Basic 2M, Pro 10M, Max 40M, Ultra unlimited) with a battery display synced to your account, and the agent is smarter: it finishes the work in hand, fixes earlier mistakes afterwards, and no longer stops after a small fix.",
     "page": "https://momo1144-mo.github.io/thoth-download/"
   },
   "page": "https://momo1144-mo.github.io/thoth-download/"

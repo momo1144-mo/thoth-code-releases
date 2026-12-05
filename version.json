@@ -1,22 +1,22 @@
 {
-  "versionCode": 20501,
-  "versionName": "2.5.1",
-  "changelog": "Thoth Code 2.5.1: weekly token limits are now Basic 1M, Pro 5M, Max 20M, Ultra unlimited, with the battery display synced to your account. The agent finishes the work in hand, fixes earlier mistakes afterwards, and no longer stops after a small fix.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.5.1/Thoth-Code-Setup-2.5.1.exe",
-  "sha256": "7dee0ceed146950e6a92453ab39851cfcb98b530e97dd3dd36492e9d6b1dc1ab",
-  "size": 78233191,
+  "versionCode": 20502,
+  "versionName": "2.5.2",
+  "changelog": "Thoth Code 2.5.2: update notice fixed (also on Windows 7), token usage now counts what each step really uses, and the agent no longer dumps long code into chat.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.5.2/Thoth-Code-Setup-2.5.2.exe",
+  "sha256": "36e13a596d91950214555b5f0ae6156ec26650be4b0d21d350bf59ffde9d2ed1",
+  "size": 106283326,
   "ia32": {
-    "versionCode": 20501,
-    "versionName": "2.5.1",
-    "changelog": "Thoth Code 2.5.1: weekly token limits are now Basic 1M, Pro 5M, Max 20M, Ultra unlimited, with the battery display synced to your account. The agent finishes the work in hand, fixes earlier mistakes afterwards, and no longer stops after a small fix.",
-    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.5.1/Thoth-Code-Win10-32bit-Setup-2.5.1.exe",
-    "sha256": "638e87754f31d9118a3812878b6b6f4b2881d659c97bfeefc9b68e4e6acda134",
-    "size": 73339199
+    "versionCode": 20502,
+    "versionName": "2.5.2",
+    "changelog": "Thoth Code 2.5.2: update notice fixed (also on Windows 7), token usage now counts what each step really uses, and the agent no longer dumps long code into chat.",
+    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.5.2/Thoth-Code-Win10-32bit-Setup-2.5.2.exe",
+    "sha256": "ca1ef8771e51749a2d529311947e6cbc25c5fc1c0ec69203e667dc50cc2102e3",
+    "size": 98131472
   },
   "win7": {
-    "versionCode": 20501,
-    "versionName": "2.5.1",
-    "changelog": "Thoth Code 2.5.1: weekly token limits are now Basic 1M, Pro 5M, Max 20M, Ultra unlimited, with the battery display synced to your account. The agent finishes the work in hand, fixes earlier mistakes afterwards, and no longer stops after a small fix.",
+    "versionCode": 20502,
+    "versionName": "2.5.2",
+    "changelog": "Thoth Code 2.5.2: update notice fixed (also on Windows 7), token usage now counts what each step really uses, and the agent no longer dumps long code into chat.",
     "page": "https://momo1144-mo.github.io/thoth-download/"
   },
   "page": "https://momo1144-mo.github.io/thoth-download/"

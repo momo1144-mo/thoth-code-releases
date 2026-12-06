@@ -1,22 +1,22 @@
 {
-  "versionCode": 20502,
-  "versionName": "2.5.2",
-  "changelog": "Thoth Code 2.5.2: update notice fixed (also on Windows 7), token usage now counts what each step really uses, and the agent no longer dumps long code into chat.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.5.2/Thoth-Code-Setup-2.5.2.exe",
-  "sha256": "36e13a596d91950214555b5f0ae6156ec26650be4b0d21d350bf59ffde9d2ed1",
-  "size": 106283326,
+  "versionCode": 20503,
+  "versionName": "2.5.3",
+  "changelog": "Thoth Code 2.5.3: writing a big file no longer freezes the app. The file is written once, when the write finishes, and a write that stalls or runs away stops with a clear message instead of looping.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.5.3/Thoth-Code-Setup-2.5.3.exe",
+  "sha256": "5150236e04ed94603dc911ac23c42970d8decc31ed16c7d42e33777f1ce7309d",
+  "size": 105927270,
   "ia32": {
-    "versionCode": 20502,
-    "versionName": "2.5.2",
-    "changelog": "Thoth Code 2.5.2: update notice fixed (also on Windows 7), token usage now counts what each step really uses, and the agent no longer dumps long code into chat.",
-    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.5.2/Thoth-Code-Win10-32bit-Setup-2.5.2.exe",
-    "sha256": "ca1ef8771e51749a2d529311947e6cbc25c5fc1c0ec69203e667dc50cc2102e3",
-    "size": 98131472
+    "versionCode": 20503,
+    "versionName": "2.5.3",
+    "changelog": "Thoth Code 2.5.3: writing a big file no longer freezes the app. The file is written once, when the write finishes, and a write that stalls or runs away stops with a clear message instead of looping.",
+    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.5.3/Thoth-Code-Win10-32bit-Setup-2.5.3.exe",
+    "sha256": "b97d7418ca0c57640c9e409501438b47e3ac6e2c788ff884fd991ed05c7997a2",
+    "size": 97775177
   },
   "win7": {
-    "versionCode": 20502,
-    "versionName": "2.5.2",
-    "changelog": "Thoth Code 2.5.2: update notice fixed (also on Windows 7), token usage now counts what each step really uses, and the agent no longer dumps long code into chat.",
+    "versionCode": 20503,
+    "versionName": "2.5.3",
+    "changelog": "Thoth Code 2.5.3: writing a big file no longer freezes the app. The file is written once, when the write finishes, and a write that stalls or runs away stops with a clear message instead of looping.",
     "page": "https://momo1144-mo.github.io/thoth-download/"
   },
   "page": "https://momo1144-mo.github.io/thoth-download/"

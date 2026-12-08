@@ -1,22 +1,22 @@
 {
-  "versionCode": 20601,
-  "versionName": "2.6.1",
-  "changelog": "Thoth Code 2.6.1: the to-do checklist now really shows inside the input box and grows out of it, with a progress bar and the current item marked. File size is shown as a line count instead of KB. Approvals are one card with Deny / Allow once / Allow for this session (edits and commands) instead of a dialog per step. A real delete tool removes a file (with a backup first) instead of turning a delete request into edits. The Restore button appears only when a backup exists and brings deleted files back too. Stray tool tags no longer print in the chat, and if the model forgets the list the app builds it from the numbered plan or asks for it.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.6.1/Thoth-Code-Setup-2.6.1.exe",
-  "sha256": "17cee210d198a5fbe0e927eea43d39cc42f627943a963a170af2e1aea9472677",
-  "size": 105945981,
+  "versionCode": 20602,
+  "versionName": "2.6.2",
+  "changelog": "Thoth Code 2.6.2: a snapshot of the project is taken before every terminal command, and the command card now has a Restore button. The to-do rule moved to the top of the system prompt so the checklist really appears in the input box. The system prompt is shorter and the full file re-read after every write is gone, so replies start sooner.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.6.2/Thoth-Code-Setup-2.6.2.exe",
+  "sha256": "ca2d52ff752eb35e0a388dc83e01fef3f684dc81ede41ed307adea67eb00aa59",
+  "size": 105947687,
   "ia32": {
-    "versionCode": 20601,
-    "versionName": "2.6.1",
-    "changelog": "Thoth Code 2.6.1: the to-do checklist now really shows inside the input box and grows out of it, with a progress bar and the current item marked. File size is shown as a line count instead of KB. Approvals are one card with Deny / Allow once / Allow for this session (edits and commands) instead of a dialog per step. A real delete tool removes a file (with a backup first) instead of turning a delete request into edits. The Restore button appears only when a backup exists and brings deleted files back too. Stray tool tags no longer print in the chat, and if the model forgets the list the app builds it from the numbered plan or asks for it.",
-    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.6.1/Thoth-Code-Win10-32bit-Setup-2.6.1.exe",
-    "sha256": "862d4adbc511aeab9733b03262072abc325553975d2438d1ad575d322d2ab014",
-    "size": 97800611
+    "versionCode": 20602,
+    "versionName": "2.6.2",
+    "changelog": "Thoth Code 2.6.2: a snapshot of the project is taken before every terminal command, and the command card now has a Restore button. The to-do rule moved to the top of the system prompt so the checklist really appears in the input box. The system prompt is shorter and the full file re-read after every write is gone, so replies start sooner.",
+    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.6.2/Thoth-Code-Win10-32bit-Setup-2.6.2.exe",
+    "sha256": "55e7085a43a94701f7fd4b281120617b0fa812f45853c2473f73b450b2b8921e",
+    "size": 97802490
   },
   "win7": {
-    "versionCode": 20601,
-    "versionName": "2.6.1",
-    "changelog": "Thoth Code 2.6.1: the to-do checklist now really shows inside the input box and grows out of it, with a progress bar and the current item marked. File size is shown as a line count instead of KB. Approvals are one card with Deny / Allow once / Allow for this session (edits and commands) instead of a dialog per step. A real delete tool removes a file (with a backup first) instead of turning a delete request into edits. The Restore button appears only when a backup exists and brings deleted files back too. Stray tool tags no longer print in the chat, and if the model forgets the list the app builds it from the numbered plan or asks for it.",
+    "versionCode": 20602,
+    "versionName": "2.6.2",
+    "changelog": "Thoth Code 2.6.2: a snapshot of the project is taken before every terminal command, and the command card now has a Restore button. The to-do rule moved to the top of the system prompt so the checklist really appears in the input box. The system prompt is shorter and the full file re-read after every write is gone, so replies start sooner.",
     "page": "https://momo1144-mo.github.io/thoth-download/"
   },
   "page": "https://momo1144-mo.github.io/thoth-download/"

@@ -1,22 +1,22 @@
 {
-  "versionCode": 20600,
-  "versionName": "2.6.0",
-  "changelog": "Thoth Code 2.6.0: the app now finishes the work itself. A to-do list sits above the input box and the app works through it item by item without you typing, stopping only when it needs a decision, which it asks with tappable option cards. Writing files is safer: every file is backed up with one-click restore, a missing bracket no longer wipes a file, and empty or shrunken writes are refused. Ultra is now the top tier with a longer context.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.6.0/Thoth-Code-Setup-2.6.0.exe",
-  "sha256": "4ab736591cb8c4379ab90a4bbbf53de7995ef012ed61cb4a98a5993cf3695a27",
-  "size": 105944499,
+  "versionCode": 20601,
+  "versionName": "2.6.1",
+  "changelog": "Thoth Code 2.6.1: the to-do checklist now really shows inside the input box and grows out of it, with a progress bar and the current item marked. File size is shown as a line count instead of KB. Approvals are one card with Deny / Allow once / Allow for this session (edits and commands) instead of a dialog per step. A real delete tool removes a file (with a backup first) instead of turning a delete request into edits. The Restore button appears only when a backup exists and brings deleted files back too. Stray tool tags no longer print in the chat, and if the model forgets the list the app builds it from the numbered plan or asks for it.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.6.1/Thoth-Code-Setup-2.6.1.exe",
+  "sha256": "17cee210d198a5fbe0e927eea43d39cc42f627943a963a170af2e1aea9472677",
+  "size": 105945981,
   "ia32": {
-    "versionCode": 20600,
-    "versionName": "2.6.0",
-    "changelog": "Thoth Code 2.6.0: the app now finishes the work itself. A to-do list sits above the input box and the app works through it item by item without you typing, stopping only when it needs a decision, which it asks with tappable option cards. Writing files is safer: every file is backed up with one-click restore, a missing bracket no longer wipes a file, and empty or shrunken writes are refused. Ultra is now the top tier with a longer context.",
-    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.6.0/Thoth-Code-Win10-32bit-Setup-2.6.0.exe",
-    "sha256": "15a37f0770a972826565c8965df62b00a1fde44f65cec558ab0876c7c3c69e74",
-    "size": 97799051
+    "versionCode": 20601,
+    "versionName": "2.6.1",
+    "changelog": "Thoth Code 2.6.1: the to-do checklist now really shows inside the input box and grows out of it, with a progress bar and the current item marked. File size is shown as a line count instead of KB. Approvals are one card with Deny / Allow once / Allow for this session (edits and commands) instead of a dialog per step. A real delete tool removes a file (with a backup first) instead of turning a delete request into edits. The Restore button appears only when a backup exists and brings deleted files back too. Stray tool tags no longer print in the chat, and if the model forgets the list the app builds it from the numbered plan or asks for it.",
+    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.6.1/Thoth-Code-Win10-32bit-Setup-2.6.1.exe",
+    "sha256": "862d4adbc511aeab9733b03262072abc325553975d2438d1ad575d322d2ab014",
+    "size": 97800611
   },
   "win7": {
-    "versionCode": 20600,
-    "versionName": "2.6.0",
-    "changelog": "Thoth Code 2.6.0: the app now finishes the work itself. A to-do list sits above the input box and the app works through it item by item without you typing, stopping only when it needs a decision, which it asks with tappable option cards. Writing files is safer: every file is backed up with one-click restore, a missing bracket no longer wipes a file, and empty or shrunken writes are refused. Ultra is now the top tier with a longer context.",
+    "versionCode": 20601,
+    "versionName": "2.6.1",
+    "changelog": "Thoth Code 2.6.1: the to-do checklist now really shows inside the input box and grows out of it, with a progress bar and the current item marked. File size is shown as a line count instead of KB. Approvals are one card with Deny / Allow once / Allow for this session (edits and commands) instead of a dialog per step. A real delete tool removes a file (with a backup first) instead of turning a delete request into edits. The Restore button appears only when a backup exists and brings deleted files back too. Stray tool tags no longer print in the chat, and if the model forgets the list the app builds it from the numbered plan or asks for it.",
     "page": "https://momo1144-mo.github.io/thoth-download/"
   },
   "page": "https://momo1144-mo.github.io/thoth-download/"

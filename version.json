@@ -1,22 +1,22 @@
 {
-  "versionCode": 20602,
-  "versionName": "2.6.2",
-  "changelog": "Thoth Code 2.6.2: a snapshot of the project is taken before every terminal command, and the command card now has a Restore button. The to-do rule moved to the top of the system prompt so the checklist really appears in the input box. The system prompt is shorter and the full file re-read after every write is gone, so replies start sooner.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.6.2/Thoth-Code-Setup-2.6.2.exe",
-  "sha256": "ca2d52ff752eb35e0a388dc83e01fef3f684dc81ede41ed307adea67eb00aa59",
-  "size": 105947687,
+  "versionCode": 20603,
+  "versionName": "2.6.3",
+  "changelog": "Thoth Code 2.6.3: Restore now works on a file a terminal command changed, not only on files the app wrote itself. A plain bulleted plan shows up as the to-do list, and stray tags no longer print in replies. The second-opinion review no longer holds up the first step, and a slow reviewer's notes now arrive afterwards instead of being dropped.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.6.3/Thoth-Code-Setup-2.6.3.exe",
+  "sha256": "4af7dc20dc76d9cfe0d95c1907109ae9b18abc369ce32e9841e11a944d9e868a",
+  "size": 105950018,
   "ia32": {
-    "versionCode": 20602,
-    "versionName": "2.6.2",
-    "changelog": "Thoth Code 2.6.2: a snapshot of the project is taken before every terminal command, and the command card now has a Restore button. The to-do rule moved to the top of the system prompt so the checklist really appears in the input box. The system prompt is shorter and the full file re-read after every write is gone, so replies start sooner.",
-    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.6.2/Thoth-Code-Win10-32bit-Setup-2.6.2.exe",
-    "sha256": "55e7085a43a94701f7fd4b281120617b0fa812f45853c2473f73b450b2b8921e",
-    "size": 97802490
+    "versionCode": 20603,
+    "versionName": "2.6.3",
+    "changelog": "Thoth Code 2.6.3: Restore now works on a file a terminal command changed, not only on files the app wrote itself. A plain bulleted plan shows up as the to-do list, and stray tags no longer print in replies. The second-opinion review no longer holds up the first step, and a slow reviewer's notes now arrive afterwards instead of being dropped.",
+    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.6.3/Thoth-Code-Win10-32bit-Setup-2.6.3.exe",
+    "sha256": "a590e9f87e1ec33fc059334691d8bd87226e3aa3abbeacce08661c784067021a",
+    "size": 97805237
   },
   "win7": {
-    "versionCode": 20602,
-    "versionName": "2.6.2",
-    "changelog": "Thoth Code 2.6.2: a snapshot of the project is taken before every terminal command, and the command card now has a Restore button. The to-do rule moved to the top of the system prompt so the checklist really appears in the input box. The system prompt is shorter and the full file re-read after every write is gone, so replies start sooner.",
+    "versionCode": 20603,
+    "versionName": "2.6.3",
+    "changelog": "Thoth Code 2.6.3: Restore now works on a file a terminal command changed, not only on files the app wrote itself. A plain bulleted plan shows up as the to-do list, and stray tags no longer print in replies. The second-opinion review no longer holds up the first step, and a slow reviewer's notes now arrive afterwards instead of being dropped.",
     "page": "https://momo1144-mo.github.io/thoth-download/"
   },
   "page": "https://momo1144-mo.github.io/thoth-download/"

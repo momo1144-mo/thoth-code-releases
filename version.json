@@ -1,23 +1,28 @@
 {
-  "versionCode": 20603,
-  "versionName": "2.6.3",
-  "changelog": "Thoth Code 2.6.3: Restore now works on a file a terminal command changed, not only on files the app wrote itself. A plain bulleted plan shows up as the to-do list, and stray tags no longer print in replies. The second-opinion review no longer holds up the first step, and a slow reviewer's notes now arrive afterwards instead of being dropped.",
-  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.6.3/Thoth-Code-Setup-2.6.3.exe",
-  "sha256": "4af7dc20dc76d9cfe0d95c1907109ae9b18abc369ce32e9841e11a944d9e868a",
-  "size": 105950018,
-  "ia32": {
-    "versionCode": 20603,
-    "versionName": "2.6.3",
-    "changelog": "Thoth Code 2.6.3: Restore now works on a file a terminal command changed, not only on files the app wrote itself. A plain bulleted plan shows up as the to-do list, and stray tags no longer print in replies. The second-opinion review no longer holds up the first step, and a slow reviewer's notes now arrive afterwards instead of being dropped.",
-    "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.6.3/Thoth-Code-Win10-32bit-Setup-2.6.3.exe",
-    "sha256": "a590e9f87e1ec33fc059334691d8bd87226e3aa3abbeacce08661c784067021a",
-    "size": 97805237
-  },
-  "win7": {
-    "versionCode": 20603,
-    "versionName": "2.6.3",
-    "changelog": "Thoth Code 2.6.3: Restore now works on a file a terminal command changed, not only on files the app wrote itself. A plain bulleted plan shows up as the to-do list, and stray tags no longer print in replies. The second-opinion review no longer holds up the first step, and a slow reviewer's notes now arrive afterwards instead of being dropped.",
-    "page": "https://momo1144-mo.github.io/thoth-download/"
-  },
+ "versionCode": 20607,
+ "versionName": "2.6.7",
+ "changelog": "Thoth Code 2.6.7: browser panel inside the app, your own Chrome or Edge with permission and Stop, device control with a card before every change and undo, the freeze after the first file write fixed, the to-do list from the moment you send and ticking as work finishes, a stopped card with continue or start over, Arabic replies kept Arabic, and faster runs because calls that return nothing are cut early.",
+ "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.6.7/Thoth-Code-Setup-2.6.7.exe",
+ "sha256": "eebb9e6b901181881caf124da496537ea05b58ba46f551be44524fbec5e27521",
+ "size": 84975507,
+ "ia32": {
+  "versionCode": 20607,
+  "versionName": "2.6.7",
+  "changelog": "Thoth Code 2.6.7: browser panel inside the app, your own Chrome or Edge with permission and Stop, device control with a card before every change and undo, the freeze after the first file write fixed, the to-do list from the moment you send and ticking as work finishes, a stopped card with continue or start over, Arabic replies kept Arabic, and faster runs because calls that return nothing are cut early.",
+  "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.6.7/Thoth-Code-Win10-32bit-Setup-2.6.7.exe",
+  "sha256": "c6adbba85bacf967e6032da340362ddeb4688ebebc61916678679510ade91c4d",
+  "size": 80059653
+ },
+ "win7": {
+  "versionCode": 20607,
+  "versionName": "2.6.7",
+  "exe64": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.6.7/Thoth-Code-Win7-64bit-Setup-2.6.7.exe",
+  "sha256_64": "9fc92c353a5cc291326afe3c3f0cc884a6ab007a7a22a839d2fcc318a8abf969",
+  "size_64": 72936919,
+  "exe32": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.6.7/Thoth-Code-Win7-32bit-Setup-2.6.7.exe",
+  "sha256_32": "980ec3450d6e5de6fd59a5669a33b675fb58d136704130709b05d8e634f79a21",
+  "size_32": 69386212,
   "page": "https://momo1144-mo.github.io/thoth-download/"
+ },
+ "page": "https://momo1144-mo.github.io/thoth-download/"
 }

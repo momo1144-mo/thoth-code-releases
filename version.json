@@ -1,10 +1,10 @@
 {
- "versionCode": 20607,
- "versionName": "2.6.7",
- "changelog": "Thoth Code 2.6.7: browser panel inside the app, your own Chrome or Edge with permission and Stop, device control with a card before every change and undo, the freeze after the first file write fixed, the to-do list from the moment you send and ticking as work finishes, a stopped card with continue or start over, Arabic replies kept Arabic, and faster runs because calls that return nothing are cut early.",
- "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.6.7/Thoth-Code-Setup-2.6.7.exe",
- "sha256": "eebb9e6b901181881caf124da496537ea05b58ba46f551be44524fbec5e27521",
- "size": 84975507,
+ "versionCode": 20809,
+ "versionName": "2.8.9",
+ "changelog": "Thoth Code 2.8.9: video lines now come from the model's own reply and the app refuses to render rather than invent placeholder lines; a render failure reports its real reason instead of a timeout; the audio encoder ships as a separate replaceable file with its licences beside it, and there is a Licences screen under About.",
+ "exe": "https://github.com/momo1144-mo/thoth-code-releases/releases/download/v2.8.9/Thoth-Code-Setup-2.8.9.exe",
+ "sha256": "0f1a40c9835433738c32ee17fa5445f4a757ef47d7e4182756bb4bd40aa27965",
+ "size": 85125471,
  "ia32": {
   "versionCode": 20607,
   "versionName": "2.6.7",
